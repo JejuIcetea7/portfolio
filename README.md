@@ -1,5 +1,7 @@
 # 유다연 | 포트폴리오  
-  
+
+<br>
+
 ## 소개
 
 머신러닝 엔지니어를 목표로, 데이터 파이프라인 구축, 모델 학습 및 서빙, LLM 에이전트 등 다양한 경험을 쌓고 있습니다.  
@@ -39,4 +41,4 @@
 
 `LangChain` `OpenAI API` `FastAPI`
 
-[Repository](https://github.com/JejuIcetea7/gachi-jeju)
+**[Repository](https://github.com/JejuIcetea7/gachi-jeju)**
