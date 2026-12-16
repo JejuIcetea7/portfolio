@@ -2,7 +2,8 @@
   
 ## 소개
 
-머신러닝 엔지니어를 목표로, 데이터 파이프라인 구축, 모델 학습 및 서빙, LLM 에이전트 등 다양한 경험을 쌓고 있습니다. 좋은 선택을 위해 고민하는 머신러닝 엔지니어로 성장하고 싶습니다!  
+머신러닝 엔지니어를 목표로, 데이터 파이프라인 구축, 모델 학습 및 서빙, LLM 에이전트 등 다양한 경험을 쌓고 있습니다.  
+좋은 선택을 위해 고민하는 머신러닝 엔지니어로 성장하고 싶습니다.  
 
 ## 대표 프로젝트  
 
@@ -14,10 +15,26 @@
 
 `PyTorch` `scikit-learn` `MediaPipe` `OpenCV` `FastAPI`
 
-[GitHub](https://github.com/JejuIcetea7/sign-language-recognition-v2)
+**[Repository](https://github.com/JejuIcetea7/sign-language-recognition-v2)**
 
-
+---
 ### 채용 공고 검색 구현  
+여러 기업의 채용 공고 데이터를 자동으로 수집하고, 유사도 기반 공고 검색 구현  
+- 채용 공고 를 cron을 통해 12시간마다 자동 수집
+- LLM을 사용해 공고 본문을 직무, 경력 등의 필드로 구조화
+- 구조화 된 공고를 임베딩하여 벡터 데이터베이스 구축
 
+`Playwright` `OpenAI API` `sentence-transformer` `ChromaDB`
 
+**[Repository](https://github.com/JejuIcetea7/job-posting-search)**
+
+---
 ### 대화형 일정 생성 AI Agent 개발 | 같이 가는 제주
+이동 약자와 동반자의 이동조건을 고려해 여행지를 찾고 일정을 구성하는 AI 여행 플래너  
+- 공공데이터의 무장애 관광지 데이터를 통합하여 관광지 170곳 DB 구축
+- LangChain Agent에 관광지 검색 및 조회 도구를 연결해 일정 생성
+- 생성된 일정을 실제 조회 데이터와 대조해서 미충족 조건을 확인하고 LLM에 전달하여 일정 수정
+
+`LangChain` `OpenAI API` `Fast API`
+
+[Repository](https://github.com/JejuIcetea7/gachi-jeju)
